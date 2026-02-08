@@ -1,0 +1,51 @@
+.card {
+    background: linear-gradient(to right, #FF5F6D, #FFC371);
+    border: 2px solid #FFC0CB;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 2s ease;
+}
+
+.falling-hearts {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: fall 3s infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10px); }
+    100% { transform: translateY(100vh); }
+}
+
+.envelope {
+    width: 200px;
+    height: 130px;
+    background: #fff;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    position: relative;
+    margin: 20px auto;
+    animation: open 0.5s ease forwards;
+}
+
+@keyframes open {
+    from { transform: rotateX(0deg); }
+    to { transform: rotateX(180deg); }
+}
+
+.flower-border {
+    border: 10px solid transparent;
+    border-image: url('flower-border.png') 30 stretch;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 10px;
+        font-size: 0.8em;
+    }
+}
